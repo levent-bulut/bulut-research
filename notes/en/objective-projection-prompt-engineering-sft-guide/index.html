@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Note on the Objective Projection Prompt and SFT Guide</title>
+<meta name="description" content="A short note on a guide that tackles language models&#x27; habit of naming emotions through three layers: prompting, fine-tuning and measured evaluation.">
+<meta name="author" content="Levent Bulut">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-prompt-engineering-sft-guide/">
+<link rel="alternate" hreflang="tr" href="https://levent-bulut.github.io/bulut-research/notes/tr/yapay-zeka-prompt-sft-rehberi-nesnel-izdusum/">
+<link rel="icon" href="../../../favicon.ico">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-prompt-engineering-sft-guide/#note",
+ "headline": "A Note on the Objective Projection Prompt and SFT Guide",
+ "description": "A short note on a guide that tackles language models' habit of naming emotions through three layers: prompting, fine-tuning and measured evaluation.",
+ "inLanguage": "en",
+ "url": "https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-prompt-engineering-sft-guide/",
+ "author": {
+  "@id": "https://orcid.org/0009-0007-7500-2261"
+ },
+ "isPartOf": {
+  "@id": "https://levent-bulut.github.io/bulut-research/#website"
+ },
+ "isBasedOn": "https://leventbulut.com/objective-projection-prompt-engineering-sft-guide/",
+ "workTranslation": {
+  "@id": "https://levent-bulut.github.io/bulut-research/notes/tr/yapay-zeka-prompt-sft-rehberi-nesnel-izdusum/#note"
+ }
+}
+</script>
+</head>
+<body>
+<main class="section">
+<p><a href="../../../">Home</a> › <a href="../../">Article notes</a> · <a href="../../tr/yapay-zeka-prompt-sft-rehberi-nesnel-izdusum/" hreflang="tr">Türkçe sürüm</a></p>
+<article>
+<h1>A Note on the Objective Projection Prompt and SFT Guide</h1>
+<p><em>Author: Levent Bulut, a former journalist, author and the founder of the Objective Projection method</em></p>
+<p>Ask a language model for an emotional scene and you usually get the emotion&#x27;s name; the guide sets out what can be done about that habit in daily work, across three layers.</p>
+<p>Writers know the problem. The sentences are flawless but leave the reader nothing to build. The character &quot;is afraid&quot;, the heart beats through a comparison, the room turns &quot;suffocating&quot; through an adjective. The emotion is written on the surface instead of being drawn from the scene&#x27;s physical world. The guide gives writers, screenwriters and model developers a practical way into the same problem.</p>
+<p>The route it proposes has three steps. First, the prompt: the two constitutional rules (Emotion Embargo, Exclusion of Similes) and the four working rules are stated plainly, the planning dimensions are kept out of the prose, and the model checks its own output once more. Second, supervised fine-tuning on the open dataset: converting records into a training format and a light LoRA run, optionally with preference pairs. Third, and most important, evaluation. The guide&#x27;s main warning sits here: the measurements available so far show models failing to agree with people on several of these rules, so a measured human check has to have the last say.</p>
+<p>The limit: the code in the guide is a set of starting templates; no published training run stands behind it. No study has yet independently assessed a model fine-tuned on this dataset, so the guide makes no claim that fine-tuning brings a gain. The reliability figures it cites come from Turkish scenes and a single independent annotator; the English labels have not been tested.</p>
+<p>Read the full article: <a href="https://leventbulut.com/objective-projection-prompt-engineering-sft-guide/">https://leventbulut.com/objective-projection-prompt-engineering-sft-guide/</a> </p>
+</article>
+</main>
+</body>
+</html>

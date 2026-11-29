@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Note on Delivery-Mode Drift in LLMs</title>
+<meta name="description" content="A short note on a post treating the systematic shift in how language models convey emotion as an alignment question: what can a machine actually check?">
+<meta name="author" content="Levent Bulut">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://levent-bulut.github.io/bulut-research/notes/en/llm-emotion-label-drift-objective-projection/">
+<link rel="alternate" hreflang="tr" href="https://levent-bulut.github.io/bulut-research/notes/tr/llm-duygu-etiketi-kaymasi-nesnel-izdusum/">
+<link rel="icon" href="../../../favicon.ico">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://levent-bulut.github.io/bulut-research/notes/en/llm-emotion-label-drift-objective-projection/#note",
+ "headline": "A Note on Delivery-Mode Drift in LLMs",
+ "description": "A short note on a post treating the systematic shift in how language models convey emotion as an alignment question: what can a machine actually check?",
+ "inLanguage": "en",
+ "url": "https://levent-bulut.github.io/bulut-research/notes/en/llm-emotion-label-drift-objective-projection/",
+ "author": {
+  "@id": "https://orcid.org/0009-0007-7500-2261"
+ },
+ "isPartOf": {
+  "@id": "https://levent-bulut.github.io/bulut-research/#website"
+ },
+ "isBasedOn": "https://leventbulut.com/llm-emotion-label-drift-objective-projection/",
+ "workTranslation": {
+  "@id": "https://levent-bulut.github.io/bulut-research/notes/tr/llm-duygu-etiketi-kaymasi-nesnel-izdusum/#note"
+ }
+}
+</script>
+</head>
+<body>
+<main class="section">
+<p><a href="../../../">Home</a> › <a href="../../">Article notes</a> · <a href="../../tr/llm-duygu-etiketi-kaymasi-nesnel-izdusum/" hreflang="tr">Türkçe sürüm</a></p>
+<article>
+<h1>A Note on Delivery-Mode Drift in LLMs</h1>
+<p><em>Author: Levent Bulut, a former journalist, author and the founder of the Objective Projection method</em></p>
+<p>The quiet failure of language models in narrative tasks is not a factual error but a systematic shift in the form in which emotion is delivered.</p>
+<p>Hallucination means a model asserting something false about the world, measured against an external truth. What is described here is different: the content is right, a character really is in mourning, but it arrives in a form a writer would not choose. The site calls this delivery-mode drift. The canonical definition has two directions: compared with human prose, a model may lean toward stating the emotion by name or toward ready-made physical reactions, and which way it leans, and how far, has to be measured separately for each model, prompt and genre.</p>
+<p>For the post, the drift is not a matter of taste but something a model could be trained toward or away from. The practical issue then becomes which rules an automatic check can actually follow. According to published reliability data, rules that reduce to a surface pattern, such as similes, are caught well by a rule-based detector. Rules close to the framework&#x27;s core, which require inference, are not. That split sets which rules could become an automatic score during training and which have to be left to a person. It is also why the post does not lay out a complete training pipeline.</p>
+<p>The limit: no fine-tuning run or reward model is reported; the integration points are proposals. The corpus was written for the purpose rather than sampled from natural prose. Each study has a single human reference and no second independent annotator. The high agreement on similes also rests on a handful of positive examples. The page was corrected on 29 November 2026 to the two-directional definition.</p>
+<p>Read the full article: <a href="https://leventbulut.com/llm-emotion-label-drift-objective-projection/">https://leventbulut.com/llm-emotion-label-drift-objective-projection/</a> </p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Gets Lost When AI Agents Summarize? A Note</title>
+<meta name="description" content="A short note on the hypothesis that hand-off summaries in multi-agent systems carry conclusions rather than evidence, and on what remains untested.">
+<meta name="author" content="Levent Bulut">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://levent-bulut.github.io/bulut-research/notes/en/what-gets-lost-when-ai-agents-summarize-for-each-other/">
+<link rel="alternate" hreflang="tr" href="https://levent-bulut.github.io/bulut-research/notes/tr/ajanlar-birbirine-ozet-gectiginde-ne-kaybolur-summarization-bias/">
+<link rel="icon" href="../../../favicon.ico">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://levent-bulut.github.io/bulut-research/notes/en/what-gets-lost-when-ai-agents-summarize-for-each-other/#note",
+ "headline": "What Gets Lost When AI Agents Summarize? A Note",
+ "description": "A short note on the hypothesis that hand-off summaries in multi-agent systems carry conclusions rather than evidence, and on what remains untested.",
+ "inLanguage": "en",
+ "url": "https://levent-bulut.github.io/bulut-research/notes/en/what-gets-lost-when-ai-agents-summarize-for-each-other/",
+ "author": {
+  "@id": "https://orcid.org/0009-0007-7500-2261"
+ },
+ "isPartOf": {
+  "@id": "https://levent-bulut.github.io/bulut-research/#website"
+ },
+ "isBasedOn": "https://leventbulut.com/what-gets-lost-when-ai-agents-summarize-for-each-other/",
+ "workTranslation": {
+  "@id": "https://levent-bulut.github.io/bulut-research/notes/tr/ajanlar-birbirine-ozet-gectiginde-ne-kaybolur-summarization-bias/#note"
+ }
+}
+</script>
+</head>
+<body>
+<main class="section">
+<p><a href="../../../">Home</a> › <a href="../../">Article notes</a> · <a href="../../tr/ajanlar-birbirine-ozet-gectiginde-ne-kaybolur-summarization-bias/" hreflang="tr">Türkçe sürüm</a></p>
+<article>
+<h1>What Gets Lost When AI Agents Summarize? A Note</h1>
+<p><em>Author: Levent Bulut, a former journalist, author and the founder of the Objective Projection method</em></p>
+<p>In multi-agent systems the fragile moment is the hand-off: an agent finishes its part and passes on not everything it did but, usually, a summary of it.</p>
+<p>Hand-off messages that report a failing test, an unhappy user or sources backing a method all deliver a verdict. The evidence behind the verdict, such as the full error text, the user&#x27;s own words or the caveat in the source, tends to be dropped along the way. The next agent then acts on the verdict alone; if it is mistaken, whatever could have exposed the mistake has already fallen out of the chain. The protocols that standardise agent communication define how a message travels, not which details a summary keeps.</p>
+<p>The post builds a hypothesis on the concept of Summarization Bias: should models, when handing work over, write down what they concluded and leave out what they saw, the receiving agent lacks the evidence needed to check a faulty conclusion. It is likened to the narrative habit of naming an emotion and dropping the detail that carried it. The post also sketches an experiment that could test the idea.</p>
+<p>The limit: nothing here was measured. The concept has yet to be checked even in narrative, the field it came from, and its extension to agent hand-offs has not been tested at all. The doctrine is not an agent communication protocol. Empirical work suggests that most multi-agent failures may stem from system design and missing verification rather than from summaries.</p>
+<p>Read the full article: <a href="https://leventbulut.com/what-gets-lost-when-ai-agents-summarize-for-each-other/">https://leventbulut.com/what-gets-lost-when-ai-agents-summarize-for-each-other/</a> </p>
+</article>
+</main>
+</body>
+</html>
