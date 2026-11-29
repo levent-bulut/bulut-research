@@ -37,7 +37,7 @@
 
     Program: The Bulut Doctrine — Objective Projection (Nesnel İzdüşüm)
     Field: Narrative Engineering, computational narratology,
-           physics of literature, news physics
+           physical detail in fiction, news physics
 
     Frameworks documented on this portal:
       Objective Projection      DOI 10.5281/zenodo.18478353
@@ -65,8 +65,8 @@
 /* LICENSE */
 
     Source code: MIT
-    Research content: CC BY-NC-ND 4.0
-    https://creativecommons.org/licenses/by-nc-nd/4.0/
+    Research content: CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
 
 
 /* NOTE */

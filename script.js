@@ -260,7 +260,7 @@
     var container = document.getElementById("framework");
     if (container) {
       container.innerHTML =
-        '<p class="empty-state">The research index is temporarily unavailable. The full record remains accessible at the <a href="https://leventbulut.com/corpus/" target="_blank" rel="noopener">official corpus</a>.</p>';
+        '<p class="empty-state">The research index is temporarily unavailable. The full record remains accessible at the <a href="https://leventbulut.com/corpus/" target="_blank" rel="noopener">corpus</a>.</p>';
     }
     var grid = document.getElementById("research-grid");
     if (grid) {

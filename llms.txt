@@ -1,11 +1,11 @@
 # Levent Bulut Research
 
-> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (46 records, Zenodo and Hugging Face) under CC BY-NC-ND 4.0.
+> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (46 records, Zenodo and Hugging Face) under CC BY 4.0.
 
 Key facts:
 - Author: Levent Bulut, independent researcher, founder of the Objective Projection methodology and the Bulut Doctrine. ORCID: 0009-0007-7500-2261.
-- The Bulut Doctrine models narrative as a physical system: emotional states are encoded through six measurable physical variables (Luminous Decay, Thermal Gradient, Acoustic Impedance, Kinetic Momentum, Atmospheric Pressure, Spatial Geometry) instead of cortical emotion labels, targeting the pre-cortical thalamo-amygdala pathway.
-- Core constructs: Objective Projection (method), Narrative Entropy Sn (metric), Narrative Gravity Ng (construct), Narrative Inertia (construct), Information Friction (scored dimension), Summarization Bias (construct), Universal Biological Interface (framework), News Physics (research line).
+- The Bulut Doctrine proposes building emotion in fiction from physical detail rather than naming it, planned across six physical planning dimensions (Luminous Decay, Thermal Gradient, Acoustic Impedance, Kinetic Momentum, Atmospheric Pressure, Spatial Geometry). The dimensions are writing tools, not claims about readers' bodies; effects on readers are untested. Rules: 2 constitutional + 4 working. Ng is qualitative only (formula withdrawn); Sn has no canonical scale.
+- Core constructs: Objective Projection (method), Narrative Entropy Sn (metric), Narrative Gravity Ng (construct), Narrative Inertia (construct), Information Friction (scored dimension), Summarization Bias (construct), Universal Biological Interface (untested hypothesis), News Physics (research line).
 - Corpus: 46 DOI-registered works published February–May 2026. Foundational DOI: 10.5281/zenodo.18481356. Dataset DOI: 10.57967/hf/8960 (500 annotated scenes, Hugging Face).
 
 ## Portal Pages
@@ -20,9 +20,9 @@ Key facts:
 ## Framework Pages
 
 - [Objective Projection](https://levent-bulut.github.io/bulut-research/framework/objective-projection/): The core parametric methodology. Foundational DOI 10.5281/zenodo.18478353; verified by the OPCT protocol.
-- [Narrative Entropy (Sn)](https://levent-bulut.github.io/bulut-research/framework/narrative-entropy/): Quantifies structural disorder; canonical definition DOI 10.5281/zenodo.20459351; formally compared with Shannon entropy.
+- [Narrative Entropy (Sn)](https://levent-bulut.github.io/bulut-research/framework/narrative-entropy/): Proposed construct for structural disorder (no canonical scale); canonical definition DOI 10.5281/zenodo.20459351; formally compared with Shannon entropy.
 - [Information Friction](https://levent-bulut.github.io/bulut-research/framework/information-friction/): Scored dimension of the Sn Measurement Protocol v1.0 (DOI 10.5281/zenodo.19410663), alongside Causal Branching.
-- [Narrative Gravity (Ng)](https://levent-bulut.github.io/bulut-research/framework/narrative-gravity/): Mathematical mass and Vacuum Variable in high-entropy systems; the Ng Operator (DOI 10.5281/zenodo.19275490).
+- [Narrative Gravity (Ng)](https://levent-bulut.github.io/bulut-research/framework/narrative-gravity/): Qualitative concept only (formula withdrawn); the Ng Operator (DOI 10.5281/zenodo.19275490).
 - [Narrative Inertia](https://levent-bulut.github.io/bulut-research/framework/narrative-inertia/): Persistence of narrative trajectories; connected to Narrative Momentum (Nm), NME and NED.
 - [Summarization Bias](https://levent-bulut.github.io/bulut-research/framework/summarization-bias/): Systematic distortions in machine (LLM) compression of narratives (related DOI 10.5281/zenodo.20090216).
 
@@ -36,9 +36,9 @@ Key facts:
 
 ## Primary Source (Authoritative)
 
-- [leventbulut.com](https://leventbulut.com): Official laboratory and archive — the canonical home of this research.
+- [leventbulut.com](https://leventbulut.com): Primary website and archive — the canonical home of this research.
 - [Corpus](https://leventbulut.com/corpus/): The authoritative index of all 46 DOI-registered works with full metadata.
-- [About](https://leventbulut.com/about/): Official author profile of Levent Bulut.
+- [About](https://leventbulut.com/about/): Author profile of Levent Bulut.
 
 ## External Records
 

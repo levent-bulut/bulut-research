@@ -10,7 +10,7 @@
     "primarySource": "https://leventbulut.com",
     "portal": "https://levent-bulut.github.io/bulut-research/",
     "fullIndex": "https://levent-bulut.github.io/bulut-research/research-index.json",
-    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   "modules": [
     {
@@ -21,7 +21,8 @@
       "page": "https://levent-bulut.github.io/bulut-research/framework/objective-projection/",
       "article": "https://leventbulut.com/what-is-objective-projection/",
       "repository": "https://github.com/levent-bulut/objective-projection",
-      "doi": "10.5281/zenodo.18478353"
+      "doi": "10.5281/zenodo.18478353",
+      "status": "methodology"
     },
     {
       "id": "narrative-entropy",
@@ -57,7 +58,8 @@
       "type": "Construct",
       "page": "https://levent-bulut.github.io/bulut-research/framework/narrative-inertia/",
       "article": "https://leventbulut.com/corpus/",
-      "doi": "10.5281/zenodo.19458013"
+      "doi": "10.5281/zenodo.19458013",
+      "status": "proposed, not operationalized or tested"
     },
     {
       "id": "summarization-bias",
@@ -66,7 +68,8 @@
       "type": "Construct",
       "page": "https://levent-bulut.github.io/bulut-research/framework/summarization-bias/",
       "article": "https://leventbulut.com/corpus/",
-      "doi": "10.5281/zenodo.20090216"
+      "doi": "10.5281/zenodo.20090216",
+      "status": "untested hypothesis"
     }
   ]
 }

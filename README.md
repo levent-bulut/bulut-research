@@ -19,14 +19,14 @@ Built with plain HTML5, CSS3 and vanilla JavaScript. No framework, no build step
 
 ## The research program
 
-The Bulut Doctrine models narrative as a physical system. Instead of naming emotions, it specifies the physical conditions that produce them in the reader's autonomic system, encoded through six measurable variables — Luminous Decay, Thermal Gradient, Acoustic Impedance, Kinetic Momentum, Atmospheric Pressure, and Spatial Geometry — targeting the pre-cortical thalamo-amygdala pathway rather than cortical emotion labels.
+The Bulut Doctrine proposes building emotion in fiction from physical detail rather than naming it. A scene can be planned across six physical planning dimensions — Luminous Decay, Thermal Gradient, Acoustic Impedance, Kinetic Momentum, Atmospheric Pressure, and Spatial Geometry — from which the reader rebuilds the state. The dimensions are planning tools for the writer, not claims about the reader's body, and the method's effects on readers have not yet been tested. Rules: two constitutional rules (Emotion Embargo, Exclusion of Similes) and four working rules (Materialized Metaphors, Micro Focus, Temporal Anchor, Atmosphere Contradiction).
 
 **Three research programs**
 
 | Program | Scope | Frameworks |
 |---|---|---|
-| Objective Projection & Narrative Engineering | The physics of literature | Objective Projection |
-| Narrative Dynamics | Entropy, gravity, persistence | Narrative Entropy (Sn), Narrative Gravity (Ng), Narrative Inertia |
+| Objective Projection & Narrative Engineering | Physical detail instead of emotion labels | Objective Projection |
+| Narrative Dynamics | Entropy, gravity, persistence (analogies; Ng qualitative only) | Narrative Entropy (Sn), Narrative Gravity (Ng), Narrative Inertia |
 | Information Physics & News Physics | Journalism, friction, machine compression | Information Friction, Summarization Bias |
 
 ---
@@ -42,7 +42,7 @@ Each framework has a dedicated reference page with `DefinedTerm` structured data
 | Narrative Gravity (Ng) | [/framework/narrative-gravity/](https://levent-bulut.github.io/bulut-research/framework/narrative-gravity/) | [10.5281/zenodo.19275490](https://doi.org/10.5281/zenodo.19275490) |
 | Narrative Inertia | [/framework/narrative-inertia/](https://levent-bulut.github.io/bulut-research/framework/narrative-inertia/) | [10.5281/zenodo.19458013](https://doi.org/10.5281/zenodo.19458013) |
 | Information Friction | [/framework/information-friction/](https://levent-bulut.github.io/bulut-research/framework/information-friction/) | [10.5281/zenodo.19410663](https://doi.org/10.5281/zenodo.19410663) |
-| Summarization Bias | [/framework/summarization-bias/](https://levent-bulut.github.io/bulut-research/framework/summarization-bias/) | [10.5281/zenodo.20090216](https://doi.org/10.5281/zenodo.20090216) |
+| Summarization Bias | [/framework/summarization-bias/](https://levent-bulut.github.io/bulut-research/framework/summarization-bias/) | [10.5281/zenodo.22817289](https://doi.org/10.5281/zenodo.22817289) |
 
 ---
 
@@ -60,7 +60,7 @@ Each framework has a dedicated reference page with `DefinedTerm` structured data
 
 **Objective Projection Dataset: The Bulut Doctrine Narrative Engineering Corpus**
 
-500 annotated narrative scenes labelled for the six golden rules of the methodology, with a rule-based bilingual (TR–EN) detection pipeline and hard-negative examples.
+500 annotated narrative scenes labelled for the two constitutional rules and four working rules of the methodology, with a rule-based bilingual (TR–EN) detection pipeline and hard-negative examples.
 
 - Hugging Face: https://huggingface.co/datasets/leventbulut/objective-projection
 - DOI: [10.57967/hf/8960](https://doi.org/10.57967/hf/8960)
@@ -165,4 +165,4 @@ Not to be confused with academics, economists, or other public figures of the sa
 
 The source code of this portal is released under the **MIT License** (see [`LICENSE`](LICENSE)).
 
-The research content — theoretical frameworks, scholarly texts, and the dataset — is published under **[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)**.
+The research content — theoretical frameworks, scholarly texts, and the dataset — is published under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
