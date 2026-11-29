@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Caption Schema for Video Models: A Note</title>
+<meta name="description" content="A short note on a proposed caption schema for training image and video models that records only what is seen and heard in each clip.">
+<meta name="author" content="Levent Bulut">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-caption-schema-video-models/">
+<link rel="alternate" hreflang="tr" href="https://levent-bulut.github.io/bulut-research/notes/tr/video-modelleri-icin-caption-semasi-nesnel-izdusum/">
+<link rel="icon" href="../../../favicon.ico">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-caption-schema-video-models/#note",
+ "headline": "A Caption Schema for Video Models: A Note",
+ "description": "A short note on a proposed caption schema for training image and video models that records only what is seen and heard in each clip.",
+ "inLanguage": "en",
+ "url": "https://levent-bulut.github.io/bulut-research/notes/en/objective-projection-caption-schema-video-models/",
+ "author": {
+  "@id": "https://orcid.org/0009-0007-7500-2261"
+ },
+ "isPartOf": {
+  "@id": "https://levent-bulut.github.io/bulut-research/#website"
+ },
+ "isBasedOn": "https://leventbulut.com/objective-projection-caption-schema-video-models/",
+ "workTranslation": {
+  "@id": "https://levent-bulut.github.io/bulut-research/notes/tr/video-modelleri-icin-caption-semasi-nesnel-izdusum/#note"
+ }
+}
+</script>
+</head>
+<body>
+<main class="section">
+<p><a href="../../../">Home</a> › <a href="../../">Article notes</a> · <a href="../../tr/video-modelleri-icin-caption-semasi-nesnel-izdusum/" hreflang="tr">Türkçe sürüm</a></p>
+<article>
+<h1>A Caption Schema for Video Models: A Note</h1>
+<p><em>Author: Levent Bulut, a former journalist, author and the founder of the Objective Projection method</em></p>
+<p>Image and video models learn much of what they know from the descriptions attached to their training data, so what a caption says shapes how the model will behave later.</p>
+<p>Large developers have said that swapping brief, messy descriptions for long machine-written ones made their models follow prompts more closely. More detail brings a risk with it, though: captioning models tend to write about things they did not actually see. Scenes involving emotion make this sharper, because a scene can be described either through the emotion&#x27;s name or through observable detail, and the two teach a model different things.</p>
+<p>The post proposes a schema that carries the distinction Objective Projection makes for prose into the language of training data. The core rule is simple: the description holds only what the eye and ear can pick up in the clip. No emotion word, no guessed temperature, no guessed time of day; a field the captioner cannot be sure of is left empty rather than filled with an invented value. If an emotion label is needed, it lives in a separate evaluation field entered by independent people. The post also sketches how the schema could be tested.</p>
+<p>The limit: this is a method proposal, and no model has yet been trained with captions written to the schema. There is no data that captions written in observable detail perform better on emotional scenes. No schema can remove invention entirely; the aim is only to narrow the room left for it. The company reports it cites did not go through journal review and contain no finding specific to emotional scenes.</p>
+<p>Read the full article: <a href="https://leventbulut.com/objective-projection-caption-schema-video-models/">https://leventbulut.com/objective-projection-caption-schema-video-models/</a> </p>
+</article>
+</main>
+</body>
+</html>
