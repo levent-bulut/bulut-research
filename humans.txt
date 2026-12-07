@@ -49,7 +49,7 @@
 
     Foundational paper: DOI 10.5281/zenodo.18481356
     Dataset: DOI 10.57967/hf/8960 — 500 annotated narrative scenes
-    Full corpus: https://leventbulut.com/corpus/ — 46 DOI records
+    Full corpus: https://leventbulut.com/corpus/ — 51 DOI-registered works
 
 
 /* MACHINE-READABLE */

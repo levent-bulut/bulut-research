@@ -16,7 +16,7 @@
   },
   "stats": {
     "frameworks": 6,
-    "researchItems": 46,
+    "researchItems": 51,
     "languages": 2,
     "repositories": 3
   },
@@ -266,9 +266,9 @@
     },
     {
       "id": "full-corpus",
-      "title": "Full DOI Corpus (46 works)",
+      "title": "Full DOI Corpus (51 works)",
       "url": "https://leventbulut.com/corpus/",
-      "summary": "The complete academic record: 46 DOI-registered scholarly works and the research dataset, indexed on leventbulut.com/corpus.",
+      "summary": "The complete academic record: 51 DOI-registered scholarly works and the research dataset, indexed on leventbulut.com/corpus.",
       "doi": "10.5281/zenodo.19511369",
       "keywords": [
         "Corpus",

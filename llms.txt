@@ -1,18 +1,18 @@
 # Levent Bulut Research
 
-> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (46 records, Zenodo and Hugging Face) under CC BY 4.0.
+> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (51 Zenodo works plus the Hugging Face dataset: 52 DOI records) under CC BY 4.0.
 
 Key facts:
 - Author: Levent Bulut, independent researcher, founder of the Objective Projection methodology and the Bulut Doctrine. ORCID: 0009-0007-7500-2261.
 - The Bulut Doctrine proposes building emotion in fiction from physical detail rather than naming it, planned across six physical planning dimensions (Luminous Decay, Thermal Gradient, Acoustic Impedance, Kinetic Momentum, Atmospheric Pressure, Spatial Geometry). The dimensions are writing tools, not claims about readers' bodies; effects on readers are untested. Rules: 2 constitutional + 4 working. Ng is qualitative only (formula withdrawn); Sn has no canonical scale.
 - Core constructs: Objective Projection (method), Narrative Entropy Sn (metric), Narrative Gravity Ng (construct), Narrative Inertia (construct), Information Friction (scored dimension), Summarization Bias (construct), Universal Biological Interface (untested hypothesis), News Physics (research line).
-- Corpus: 46 DOI-registered works published February–May 2026. Foundational DOI: 10.5281/zenodo.18481356. Dataset DOI: 10.57967/hf/8960 (500 annotated scenes, Hugging Face).
+- Corpus: 51 DOI-registered works published February–November 2026. Foundational DOI: 10.5281/zenodo.18481356. Dataset DOI: 10.57967/hf/8960 (500 annotated scenes, Hugging Face).
 
 ## Portal Pages
 
 - [Home](https://levent-bulut.github.io/bulut-research/): Portal overview with framework index and statistics.
 - [Research Programs](https://levent-bulut.github.io/bulut-research/research/): The three research programs — Objective Projection & Narrative Engineering, Narrative Dynamics, Information Physics & News Physics.
-- [Publications](https://levent-bulut.github.io/bulut-research/publications/): Chronological index of all 46 DOI-registered works.
+- [Publications](https://levent-bulut.github.io/bulut-research/publications/): Chronological index of all 51 DOI-registered works.
 - [Datasets](https://levent-bulut.github.io/bulut-research/datasets/): The Objective Projection Dataset (DOI 10.57967/hf/8960) and the research corpus.
 - [Resources](https://levent-bulut.github.io/bulut-research/resources/): Books, open courses, academic profiles, repositories and machine-readable files.
 - [Citation](https://levent-bulut.github.io/bulut-research/citation/): APA and BibTeX entries for the core works.
@@ -37,7 +37,7 @@ Key facts:
 ## Primary Source (Authoritative)
 
 - [leventbulut.com](https://leventbulut.com): Primary website and archive — the canonical home of this research.
-- [Corpus](https://leventbulut.com/corpus/): The authoritative index of all 46 DOI-registered works with full metadata.
+- [Corpus](https://leventbulut.com/corpus/): The authoritative index of the DOI-registered works with full metadata.
 - [About](https://leventbulut.com/about/): Author profile of Levent Bulut.
 
 ## External Records
