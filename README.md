@@ -49,7 +49,7 @@ Each framework has a dedicated reference page with `DefinedTerm` structured data
 ## Portal sections
 
 - **[Research Programs](https://levent-bulut.github.io/bulut-research/research/)** — the three programs and how the frameworks relate
-- **[Publications](https://levent-bulut.github.io/bulut-research/publications/)** — all 51 DOI-registered works, chronological
+- **[Publications](https://levent-bulut.github.io/bulut-research/publications/)** — all 52 DOI-registered works, chronological
 - **[Datasets](https://levent-bulut.github.io/bulut-research/datasets/)** — the Objective Projection Dataset and the research corpus
 - **[Resources](https://levent-bulut.github.io/bulut-research/resources/)** — books, open courses, academic profiles, repositories
 - **[Citation](https://levent-bulut.github.io/bulut-research/citation/)** — APA and BibTeX entries
@@ -70,7 +70,7 @@ Each framework has a dedicated reference page with `DefinedTerm` structured data
 
 ## Publications
 
-51 DOI-registered works published February–November 2026 (52 DOI records with the Hugging Face dataset). The authoritative index with full metadata is maintained at **https://leventbulut.com/corpus/**; a chronological mirror lives at [/publications/](https://levent-bulut.github.io/bulut-research/publications/).
+52 DOI-registered works published February–November 2026 (53 DOI records with the Hugging Face dataset). The authoritative index with full metadata is maintained at **https://leventbulut.com/corpus/**; a chronological mirror lives at [/publications/](https://levent-bulut.github.io/bulut-research/publications/).
 
 Foundational paper: [The Bulut Doctrine: From Correlative to Projection](https://doi.org/10.5281/zenodo.18481356) — DOI 10.5281/zenodo.18481356
 
@@ -100,7 +100,7 @@ Every page also carries JSON-LD structured data (`WebPage`, `CollectionPage`, `D
 .
 ├── index.html                  Portal home
 ├── research/                   Research programs
-├── publications/               52 DOI records (51 works + dataset)
+├── publications/               53 DOI records (52 works + dataset)
 ├── datasets/                   Dataset portal
 ├── resources/                  Books, profiles, repositories
 ├── citation/                   APA & BibTeX
