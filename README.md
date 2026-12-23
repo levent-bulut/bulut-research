@@ -165,4 +165,4 @@ Not to be confused with academics, economists, or other public figures of the sa
 
 The source code of this portal is released under the **MIT License** (see [`LICENSE`](LICENSE)).
 
-The research content — theoretical frameworks, scholarly texts, and the dataset — is published under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
+The research content of this portal and the Hugging Face dataset are published under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. The DOI-registered works listed here keep the license stated on their own Zenodo record: most are CC BY-NC-ND 4.0, some CC BY 4.0.

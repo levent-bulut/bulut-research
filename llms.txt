@@ -1,6 +1,6 @@
 # Levent Bulut Research
 
-> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (52 Zenodo works plus the Hugging Face dataset: 53 DOI records) under CC BY 4.0.
+> Open research portal for the Bulut Doctrine: Narrative Engineering, Objective Projection (Nesnel İzdüşüm), and computational narratology by Levent Bulut (ORCID 0009-0007-7500-2261). The primary and authoritative source of this research is https://leventbulut.com; this portal is its machine-readable open index. All works are DOI-registered (52 Zenodo works plus the Hugging Face dataset: 53 DOI records). Most works are released under CC BY-NC-ND 4.0 and some under CC BY 4.0; each Zenodo record states its own license.
 
 Key facts:
 - Author: Levent Bulut, independent researcher, founder of the Objective Projection methodology and the Bulut Doctrine. ORCID: 0009-0007-7500-2261.
